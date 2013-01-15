@@ -214,22 +214,42 @@ The table below describes the current features available in the Openstack API an
 				<td>&nbsp;</td></tr>
 			<tr>				
 				<td>&nbsp;</td>
-				<td>List Metadata</td>
+				<td>List Server Metadata</td>
 				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
 				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
 			<tr>				
 				<td>&nbsp;</td>
-				<td>Set Metadata</td>
+				<td>Set Server Metadata</td>
 				<td>&nbsp;</td>
 				<td>&nbsp;</td></tr>
 			<tr>				
 				<td>&nbsp;</td>
-				<td>Update Metadata</td>
+				<td>Update Server Metadata</td>
 				<td>&nbsp;</td>
 				<td>&nbsp;</td></tr>
 			<tr>				
 				<td>&nbsp;</td>
-				<td>Delete Metadata</td>
+				<td>Delete Server Metadata</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td></tr>
+                        <tr>				
+				<td>&nbsp;</td>
+				<td>List Image Metadata</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Set Image Metadata</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Update Image Metadata</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Delete Image Metadata</td>
 				<td>&nbsp;</td>
 				<td>&nbsp;</td></tr>
 			<tr>				
