@@ -837,7 +837,7 @@ The table below describes the current features available in the Openstack API an
 			<tr>				
 				<td>&nbsp;</td>
 				<td>Get Tenants</td>
-				<td>&nbsp;</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
 				<td>&nbsp;</td></tr>
 			<tr>				
 				<td>&nbsp;</td>
