@@ -787,56 +787,56 @@ The table below describes the current features available in the Openstack API an
 			<tr>				
 				<td>&nbsp;</td>
 				<td>List Users</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
 			<tr>				
 				<td>&nbsp;</td>
-				<td>Get user by name</td>
+				<td>Get User By Name</td>
 				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
-				<td>&nbsp;</td></tr>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
 			<tr>				
 				<td>&nbsp;</td>
-				<td>get user by id</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
+				<td>Get User By Id</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
 			<tr>				
 				<td>&nbsp;</td>
-				<td>add user</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
+				<td>Add User</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
 			<tr>				
 				<td>&nbsp;</td>
-				<td>update user</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
+				<td>Update User</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
 			<tr>				
 				<td>&nbsp;</td>
 				<td>Delete Users</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
+			<tr>				
 				<td>&nbsp;</td>
+				<td>List Credentials</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td>
 				<td>&nbsp;</td></tr>
 			<tr>				
 				<td>&nbsp;</td>
-				<td>list credentials</td>
-				<td>&nbsp;</td>
+				<td>Get User Credentials</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td>
 				<td>&nbsp;</td></tr>
 			<tr>				
 				<td>&nbsp;</td>
-				<td>get user credentials</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>list user global roles</td>
+				<td>List User Global Roles</td>
 				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
 				<td>&nbsp;</td></tr>
 			<tr>				
 				<td>&nbsp;</td>
-				<td>authenticate token</td>
+				<td>Authenticate Token</td>
 				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
 				<td>&nbsp;</td></tr>
 			<tr>				
 				<td>&nbsp;</td>
-				<td>get tenants</td>
+				<td>Get Tenants</td>
 				<td>&nbsp;</td>
 				<td>&nbsp;</td></tr>
 			<tr>				
