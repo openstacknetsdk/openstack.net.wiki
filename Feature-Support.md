@@ -1181,5 +1181,62 @@ The table below describes the current features available in the Openstack API an
 				<td>Delete Agent Token</td>
 				<td>&nbsp;</td>
 				<td>&nbsp;</td></tr>
+                        <tr>				
+				<td>&nbsp;</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td colspan="4">Monitoring</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Create Volume</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>List Volume(s)</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Show Volume</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Delete Volume</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>List Volume Types</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Describe Volume Type</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Create Snapshot</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>List Snapshot</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Show Snapshot</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Delete Snapshot</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td></tr>
 		</tbody>
 	</table>
