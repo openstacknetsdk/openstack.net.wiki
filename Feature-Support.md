@@ -1187,7 +1187,7 @@ The table below describes the current features available in the Openstack API an
 				<td>&nbsp;</td>
 				<td>&nbsp;</td></tr>
 			<tr>				
-				<td colspan="4">Monitoring</td></tr>
+				<td colspan="4">Cloud Block Storage</td></tr>
 			<tr>				
 				<td>&nbsp;</td>
 				<td>Create Volume</td>
