@@ -787,7 +787,7 @@ The table below describes the current features available in the Openstack API an
 			<tr>				
 				<td>&nbsp;</td>
 				<td>List Users</td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
 				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
 			<tr>				
 				<td>&nbsp;</td>
@@ -797,22 +797,22 @@ The table below describes the current features available in the Openstack API an
 			<tr>				
 				<td>&nbsp;</td>
 				<td>Get User By Id</td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
 				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
 			<tr>				
 				<td>&nbsp;</td>
 				<td>Add User</td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
 				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
 			<tr>				
 				<td>&nbsp;</td>
 				<td>Update User</td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
 				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
 			<tr>				
 				<td>&nbsp;</td>
 				<td>Delete Users</td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
 				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
 			<tr>				
 				<td>&nbsp;</td>
