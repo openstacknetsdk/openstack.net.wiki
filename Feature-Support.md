@@ -1,9 +1,13 @@
-The table below describes the current features available in the Openstack API and the current support of this library.  This list will be changing frequestly as we continue to add new support and features.  If there are any features that you need and we currently do not support you have 2 options:
+The table below describes the current features available in the Openstack API and the current support of this library.  This list will be changing frequently as we continue to add new support and features.  It is a current representation of the available features in the master branch of the project.  See the section below for a list of features available for a specific version.  If there are any features that you need and we currently do not support you have 2 options:
 
 1. Contact us and we will try our best to get it moved up in the priority list/roadmap.
 
 2. Pull down the code, add the feature and create a pull request  :).  
- 
+
+#### Versions
+* <a href="https://github.com/rackspace/openstack.net/wiki/v1.0-Features">v1.0</a>
+
+#### Current Available Features 
 <table class="progress_tbl">
 		<colgroup><col /> <col /> <col /> <col /> <col /> <col /> <col /> <col /> </colgroup>
 		<tbody>
