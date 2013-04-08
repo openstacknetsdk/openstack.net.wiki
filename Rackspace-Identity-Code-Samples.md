@@ -1,8 +1,8 @@
-## Identity service (keystone)
+# Identity service (keystone)
 Since all service endpoints use the identity service for authentication and authorization, we will start here.
 
-### User Authentication
-##### Authenticate with username and password
+## User Authentication
+#### Authenticate with username and password
 
 ```C#
 try
@@ -20,7 +20,7 @@ catch(ResponseException ex2)
 }
 ```
 
-###### Authenticate with username and API key
+##### Authenticate with username and API key
 
 ```C#
 try
@@ -40,7 +40,7 @@ catch(ResponseException ex2)
 
 By default, the US (default) cloud instance is used (This is the instance for all Cloud Regions __EXCEPT__ LON.  All future cloud instances will be in US (default) the cloud region).  If you need to target the LON cloud instance, you only need to pass in the CloudInstance.UK
 
-###### Authenticate at the LON cloud instance.
+##### Authenticate at the LON cloud instance.
 ```C#
 try
 {
@@ -55,11 +55,11 @@ catch(ResponseException ex2)
 }
 ```
 
-### User Details and Roles
+## User Details and Roles
 retrieving details about a user is reserved for either admins, or the requesting user retrieving their own information.  The examples below show a user retrieving their own if, but we will have an examples of what administrative accounts can do.
 
-#### Basic user methods
-##### Retrieve user details by username
+### Basic user methods
+#### Retrieve user details by username
 ```C#
 try
 {
@@ -73,7 +73,7 @@ catch(ResponseException ex2)
 }
 ```
 
-##### Retrieve user details by user id
+#### Retrieve user details by user id
 ```C#
 try
 {
@@ -87,12 +87,12 @@ catch(ResponseException ex2)
 }
 ```
 
-#### Administrative user methods
+### Administrative user methods
 These methods are only available to user that exist in the __identity:user-admin__ role.  If the requesting user does not exist in this role, a exception will be thrown.
 
-##### Add User
+#### Add User
 
-##### List all global Roles
+#### List all global Roles
 ```C#
 try
 {
