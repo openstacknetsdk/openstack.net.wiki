@@ -10,3 +10,4 @@ Here we will try to give you all the information you need to quickly get started
         - <a href="https://github.com/rackspace/openstack.net/wiki/Rackspace-Cloud-Servers-Code-Samples"> Cloud Servers</a>
 - Major Releases
     - <a href="https://github.com/rackspace/openstack.net/wiki/V1.0">v1.0 [Current]</a>
+- <a href="https://github.com/rackspace/openstack.net/wiki/Copyright">Copyright/Licensing</a>
