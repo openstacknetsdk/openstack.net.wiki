@@ -2,3 +2,4 @@ This page is designed to help developers quickly get started using the openstack
 
 # Rackspace Cloud Examples
 - <a href="https://github.com/rackspace/openstack.net/wiki/Rackspace-Identity-Code-Samples">Cloud Identity</a>
+- <a href="https://github.com/rackspace/openstack.net/wiki/Rackspace-Cloud-Servers-Code-Samples"> Cloud Servers</a>
