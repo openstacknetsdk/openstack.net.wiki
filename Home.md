@@ -3,5 +3,8 @@ Welcome to the openstack.net wiki!
 Here we will try to give you all the information you need to quickly get started with the openstack.net sdk.  If there are any examples missing, or you have questions or requests, please feel free to <a href="mailto:openstack.net@lists.rackspace.com">contact us</a>.
 
 ####Contents: <br />
-<a href="https://github.com/rackspace/openstack.net/wiki/Feature-Support">Feature Support</a><br />
-<a href="https://github.com/rackspace/openstack.net/wiki/Code-Samples">Code Sample</a><br />
+- <a href="https://github.com/rackspace/openstack.net/wiki/Feature-Support">Feature Support</a><br />
+- <a href="https://github.com/rackspace/openstack.net/wiki/Code-Samples">Code Sample</a><br />
+    Rackpace Providers
+        - <a href="https://github.com/rackspace/openstack.net/wiki/Rackspace-Identity-Code-Samples">Cloud Identity</a>
+- <a href="https://github.com/rackspace/openstack.net/wiki/V1.0">v1.0 [Current]</a>
