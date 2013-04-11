@@ -12,6 +12,14 @@ or
 ## Container
 ### Create Container
 
+`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`
+`var createContainerResponse = cloudFilesProvider.CreateContainer("Container Name");`
+
+You can also have an option of passing `CloudIdentity` to individual methods.
+
+`var createContainerResponse = cloudFilesProvider.CreateContainer("Container Name", identity:cloudIdentity);`
+
+
 ## Files (Objects)
 
 ## Account
