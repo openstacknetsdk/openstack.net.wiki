@@ -10,6 +10,15 @@ or
 
 [For more information on IdentityProvider](https://github.com/rackspace/openstack.net/wiki/Rackspace-Identity-Code-Samples)
 
+There are 2 ways to pass in the identity credentials to `CloudFilesProvider`: 
+
+1. In the constructor.
+
+2. Into each method individually.
+
+Our samples below will assume the identity has been passed into the construtor.
+
+
 ## Container
 ### Create Container
 
@@ -38,9 +47,6 @@ Here are the `ObjectStore` values.
 
 > `ObjectPurged`
 
-You can also have an option of passing `CloudIdentity` to individual methods.
-
-`ObjectStore createContainerResponse = cloudFilesProvider.CreateContainer("Container Name", identity:cloudIdentity);`
 
 
 
