@@ -75,10 +75,10 @@ Check the `containerDeleteResponse` for status `ObjectStore.ContainerDeleted` fo
 ### Creating Objects from Stream
 
 `var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`
-'string fileName = "file_name.jpg";'
-'Stream stream = System.IO.File.OpenRead("c:\filepath\file_name.jpg");'
-'stream.Position = 0;'
-'cloudFilesProvider.CreateObject("container name", stream, fileName);'
+`string fileName = "file_name.jpg";`
+`Stream stream = System.IO.File.OpenRead("c:\filepath\file_name.jpg");`
+`stream.Position = 0;`
+`cloudFilesProvider.CreateObject("container name", stream, fileName);`
 
 
 ## Account
