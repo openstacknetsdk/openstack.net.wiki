@@ -33,40 +33,118 @@ Our samples below will assume the identity has been passed into the constructor.
 <pre>
 
               var provider = new CloudBlockStorageProvider();
-              IEnumerable<Volume> volumeListResponse = provider.ListVolumes(null, cloudIdentity);
+              IEnumerable&#60Volume&#62 volumeListResponse = provider.ListVolumes(null, cloudIdentity);
 
 </pre>
 ### Show Volume
-Coming Soon
+<pre>
+
+              var provider = new CloudBlockStorageProvider();
+              Volume singleVolumeResponse = provider.ShowVolume({volume_id}, null, cloudIdentity);
+
+</pre>
 ### Delete Volume
-Coming Soon
+<pre>
+
+              var provider = new CloudBlockStorageProvider();
+              bool deleteVolumeResult= provider.DeleteVolume({volume_id}, null, cloudIdentity);
+
+</pre>
 ### Volume State Helper Methods
 #### Wait For Volume To Be Available
-Coming Soon
+<pre>
+
+              var provider = new CloudBlockStorageProvider();
+              Volume volumeDetails = provider.WaitForVolumeAvailable({volume_id}, null, cloudIdentity);
+
+</pre>
 #### Wait For Volume To Be Deleted
-Coming Soon
+<pre>
+
+              var provider = new CloudBlockStorageProvider();
+              bool volumeWaitForDeletedResult = provider.WaitForVolumeDeleted({volume_id}, null, cloudIdentity);
+
+
+</pre>
 #### Wait For Volume Specific State
-Coming Soon
+<pre>
+
+              var provider = new CloudBlockStorageProvider();
+              Volume volumeWaitForStateResult = provider.WaitForVolumeState({volume_id}, VolumeState.AVAILABLE,
+                                                                   new[] { VolumeState.ERROR, VolumeState.ERROR_DELETING }, 
+                                                                   10, 5000, null, cloudIdentity);
+
+</pre>
 
 ##Volume Types
 ### List Volume Types
-Coming Soon
+<pre>
+
+              var provider = new CloudBlockStorageProvider();
+              IEnumerable&#60VolumeType&#62 volumeTypeListResponse = provider.ListVolumeTypes(null, cloudIdentity);
+
+</pre>
 ### Describe Volume Type
-Coming Soon
+<pre>
+
+              var provider = new CloudBlockStorageProvider();
+              VolumeType describeVolumeTypeResponse = provider.DescribeVolumeType({volume_type_id}, null, cloudIdentity);
+
+</pre>
 
 ##Snapshots
 ### Create Snapshot
-Coming Soon
+<pre>
+
+              var provider = new CloudBlockStorageProvider();
+              bool snapshotCreatedResponse = provider.CreateSnapshot({volume_id}, true, "Test Snapshot Name",
+                                                                      "Test Snapshot Description", null,
+                                                                      cloudIdentity);
+
+</pre>
 ### List Snapshots
-Coming Soon
+<pre>
+
+              var provider = new CloudBlockStorageProvider();
+              IEnumerable&#60Snapshot&#62 snapshotListResponse = provider.ListSnapshots(null, cloudIdentity);
+
+</pre>
 ### Show Snapshot
-Coming Soon
+<pre>
+
+              var provider = new CloudBlockStorageProvider();
+              Snapshot singleSnapshotResponse = provider.ShowSnapshot({snapshot_id}, null, cloudIdentity);
+
+</pre>
 ### Delete Snapshot
-Coming Soon
+<pre>
+
+              var provider = new CloudBlockStorageProvider();
+              bool deleteSnapshotResult = provider.DeleteSnapshot({snapshot_id}, null, cloudIdentity);
+
+</pre>
 ### Snapshot State Helper Methods
 #### Wait For Snapshot To Be Available
-Coming Soon
+<pre>
+
+              var provider = new CloudBlockStorageProvider();
+              Snapshot snapshotDetails = provider.WaitForSnapshotAvailable({snapshot_id}, null, cloudIdentity);
+
+</pre>
 #### Wait For Snapshot To Be Deleted
-Coming Soon
+<pre>
+
+              var provider = new CloudBlockStorageProvider();
+              bool snapshotWaitForDeletedResult = provider.DeleteSnapshot({snapshot_id}, null, cloudIdentity);
+
+
+</pre>
 #### Wait For Specific Snapshot State
-Coming Soon
+<pre>
+
+              var provider = new CloudBlockStorageProvider();
+              Snapshot snapshotWaitForStateResult = provider.WaitForSnapshotState({snapshot_id}, SnapshotState.AVAILABLE,
+                                                                   new[] { SnapshotState.ERROR, SnapshotState.ERROR_DELETING }, 
+                                                                   10, 5000, null, cloudIdentity);
+
+</pre>
