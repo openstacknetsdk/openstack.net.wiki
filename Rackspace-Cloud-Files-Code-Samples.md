@@ -64,6 +64,11 @@ Check the `containerDeleteResponse` for status `ObjectStore.ContainerDeleted` fo
 `var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`
 `IEnumerable<Container> containerList = cloudFilesProvider.ListContainers(region:"ord");`
 
+### List Objects in Container
+
+`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`
+`IEnumerable<ContainerObject> containerObjectList = cloudFilesProvider.ListObjects("container name");`
+
 
 ## Files (Objects)
 
