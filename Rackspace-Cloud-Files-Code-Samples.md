@@ -16,7 +16,7 @@ There are 2 ways to pass in the identity credentials to `CloudFilesProvider`:
 
 2. Into each method individually.
 
-Our samples below will assume the identity has been passed into the construtor.
+Our samples below will assume the identity has been passed into the constructor.
 
 
 ## Container
