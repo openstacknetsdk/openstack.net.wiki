@@ -54,6 +54,17 @@ Here are the `ObjectStore` values.
 
 Check the `containerDeleteResponse` for status `ObjectStore.ContainerDeleted` for container creation. 
 
+### List Container in default region
+
+`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`
+`IEnumerable<Container> containerList = cloudFilesProvider .ListContainers();`
+
+### List Container in specific region
+
+`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`
+`IEnumerable<Container> containerList = cloudFilesProvider.ListContainers(region:"ord");`
+
+
 ## Files (Objects)
 
 ## Account
