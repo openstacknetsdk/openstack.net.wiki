@@ -79,6 +79,16 @@ Check the `containerDeleteResponse` for status `ObjectStore.ContainerDeleted` fo
 `var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
 `cloudFilesProvider.DisableCDNOnContainer("container name");`    
 
+### Enable Static on Container
+
+`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
+`cloudFilesProvider.EnableStaticWebOnContainer("container name", "web index", "web error",'    
+`"web listings css", "web listing");`    
+
+### Disable Static on Container
+
+`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
+`cloudFilesProvider.DisableStaticWebOnContainer("container name");`    
 
 
 ## Files (Objects)
