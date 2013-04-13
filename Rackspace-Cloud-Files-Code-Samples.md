@@ -131,4 +131,3 @@ Check the `containerDeleteResponse` for status `ObjectStore.ContainerDeleted` fo
 
 `var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
 `cloudFilesProvider.PurgeObjectFromCDN("container name", "object name");`    
-
