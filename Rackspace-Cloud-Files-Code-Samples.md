@@ -98,11 +98,12 @@ Check the `containerDeleteResponse` for status `ObjectStore.ContainerDeleted` fo
 ### Copy Object from one container to another
 
 `var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
-`ObjectStore copyObjectResponse = cloudFilesProvider.CopyObject("source container name", "source object name", "destination container name", "destination object name");`   
+`ObjectStore copyObjectResponse = cloudFilesProvider.CopyObject("source container name", "source object`     `name", "destination container name", "destination object name");`   
 
 ### Copy Object from one container to another using Internal URL
 
 `var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
-`ObjectStore copyObjectResponse = cloudFilesProvider.CopyObject("source container name", "source object name", "destination container name", "destination object name", useInternalUrl:true);` 
+`ObjectStore copyObjectResponse = cloudFilesProvider.CopyObject("source container name", "source object`    
+ `name", "destination container name", "destination object name", useInternalUrl:true);`    
 
 ## Account
