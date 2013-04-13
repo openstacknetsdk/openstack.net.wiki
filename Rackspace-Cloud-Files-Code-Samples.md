@@ -69,6 +69,17 @@ Check the `containerDeleteResponse` for status `ObjectStore.ContainerDeleted` fo
 `var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`
 `IEnumerable<ContainerObject> containerObjectList = cloudFilesProvider.ListObjects("container name");`
 
+### Make Container Public (CDN Enable)
+
+`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`
+`cloudFilesProvider.EnableCDNOnContainer("container name");`
+
+### Make Container Private (CDN Disable)
+
+`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`
+`cloudFilesProvider.DisableCDNOnContainer("container name");`
+
+
 
 ## Files (Objects)
 
@@ -105,5 +116,3 @@ Check the `containerDeleteResponse` for status `ObjectStore.ContainerDeleted` fo
 `var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
 `ObjectStore copyObjectResponse = cloudFilesProvider.CopyObject("source container name", "source object`    
  `name", "destination container name", "destination object name", useInternalUrl:true);`    
-
-## Account
