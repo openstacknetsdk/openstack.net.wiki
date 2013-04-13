@@ -84,8 +84,11 @@ Check the `containerDeleteResponse` for status `ObjectStore.ContainerDeleted` fo
 
 `var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
 `cloudFilesProvider.CreateObjectFromFile("container name", @"c:\directory\test.jpg", "test.jpg");`    
- 
 
+### Save Object to File
+
+`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
+`cloudFilesProvider.GetObjectSaveToFile("container name", @"c:\save Directory\", "test.jpg");`    
 
 
 ## Account
