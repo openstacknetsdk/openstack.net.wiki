@@ -4,3 +4,4 @@ This page is designed to help developers quickly get started using the openstack
 - <a href="https://github.com/rackspace/openstack.net/wiki/Rackspace-Identity-Code-Samples">Cloud Identity</a>
 - <a href="https://github.com/rackspace/openstack.net/wiki/Rackspace-Cloud-Servers-Code-Samples">Cloud Servers</a>
 - <a href="https://github.com/rackspace/openstack.net/wiki/Rackspace-Cloud-Block-Storage-Code-Samples">Cloud Block Storage</a>
+- <a href="https://github.com/rackspace/openstack.net/wiki/Rackspace-Cloud-Files-Code-Samples">Cloud Files</a>
