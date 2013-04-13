@@ -71,13 +71,13 @@ Check the `containerDeleteResponse` for status `ObjectStore.ContainerDeleted` fo
 
 ### Make Container Public (CDN Enable)
 
-`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`
-`cloudFilesProvider.EnableCDNOnContainer("container name");`
+`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
+`cloudFilesProvider.EnableCDNOnContainer("container name");`    
 
 ### Make Container Private (CDN Disable)
 
-`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`
-`cloudFilesProvider.DisableCDNOnContainer("container name");`
+`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
+`cloudFilesProvider.DisableCDNOnContainer("container name");`    
 
 
 
