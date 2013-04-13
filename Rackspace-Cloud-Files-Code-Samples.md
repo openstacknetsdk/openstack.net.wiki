@@ -126,3 +126,9 @@ Check the `containerDeleteResponse` for status `ObjectStore.ContainerDeleted` fo
 `var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
 `ObjectStore copyObjectResponse = cloudFilesProvider.CopyObject("source container name", "source object`    
  `name", "destination container name", "destination object name", useInternalUrl:true);`    
+
+### Purge Public Object from container
+
+`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
+`cloudFilesProvider.PurgeObjectFromCDN("container name", "object name");`    
+
