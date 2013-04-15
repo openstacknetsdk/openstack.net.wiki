@@ -6,6 +6,7 @@ The table below describes the current features available in the Openstack API an
 
 ### Versions and Release Notes
 * <a href="https://github.com/rackspace/openstack.net/wiki/V1.0-Release-Notes">v1.0</a>
+* <a href="https://github.com/rackspace/openstack.net/wiki/V1.1-Release-Notes">v1.1</a>
 
 ### Current Available Features 
 <table class="progress_tbl">
@@ -256,29 +257,143 @@ The table below describes the current features available in the Openstack API an
 			<tr>
 				<td>&nbsp;</td>
 				<td>Create Network</td>
-				<td>&nbsp;</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
 				<td>&nbsp;</td></tr>
 			<tr>
 				<td>&nbsp;</td>
 				<td>Delete Network</td>
-				<td>&nbsp;</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
 				<td>&nbsp;</td></tr>
 			<tr>
 				<td>&nbsp;</td>
 				<td>List Networks</td>
-				<td>&nbsp;</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
 				<td>&nbsp;</td></tr>
 			<tr>
 				<td>&nbsp;</td>
 				<td>Create Server attached to Cloud Network</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>
-				<td>&nbsp;</td>
-				<td>Handle special 'public' and 'private' networks seamlessly</td>
-				<td>&nbsp;</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
 				<td>&nbsp;</td></tr>
 			<tr>				
+				<td>&nbsp;</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td></tr>
+                        <tr>				
+				<td colspan="4">Identity</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>List Users</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Get User By Name</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Get User By Id</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Add User</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Update User</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Delete Users</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>List Credentials</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Get User Credentials</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>List User Global Roles</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Authenticate Token</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Get Tenants</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td></tr>
+                        <tr>				
+				<td colspan="4">Cloud Block Storage</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Create Volume</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>List Volume(s)</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Show Volume</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Delete Volume</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>List Volume Types</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Describe Volume Type</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Create Snapshot</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>List Snapshot</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Show Snapshot</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Delete Snapshot</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+                        <tr>				
 				<td>&nbsp;</td>
 				<td>&nbsp;</td>
 				<td>&nbsp;</td>
@@ -777,68 +892,6 @@ The table below describes the current features available in the Openstack API an
 				<td>&nbsp;</td>
 				<td>&nbsp;</td></tr>
 			<tr>				
-				<td colspan="4">Identity</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>List Users</td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Get User By Name</td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Get User By Id</td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Add User</td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Update User</td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Delete Users</td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>List Credentials</td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Get User Credentials</td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>List User Global Roles</td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Authenticate Token</td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Get Tenants</td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_2_sm.png" /></td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
 				<td colspan="4">Monitoring</td></tr>
 			<tr>				
 				<td>&nbsp;</td>
@@ -1173,63 +1226,6 @@ The table below describes the current features available in the Openstack API an
 			<tr>				
 				<td>&nbsp;</td>
 				<td>Delete Agent Token</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-                        <tr>				
-				<td>&nbsp;</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td colspan="4">Cloud Block Storage</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Create Volume</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>List Volume(s)</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Show Volume</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Delete Volume</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>List Volume Types</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Describe Volume Type</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Create Snapshot</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>List Snapshot</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Show Snapshot</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Delete Snapshot</td>
 				<td>&nbsp;</td>
 				<td>&nbsp;</td></tr>
 		</tbody>
