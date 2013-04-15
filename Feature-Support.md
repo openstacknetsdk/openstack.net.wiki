@@ -315,6 +315,118 @@ The table below describes the current features available in the Openstack API an
 				<td>&nbsp;</td>
 				<td>&nbsp;</td></tr>
                         <tr>				
+				<td colspan="4">Files</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>List Containers</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Get Account Metadata</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>List Objects in Container</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Object Filters</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Create container</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Delete container</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Update container Metadata</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Get Object</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Create/Update object</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Large object support</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Chunking</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Copy object</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>delete object</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Get object metadata</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>List CDN Containers</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Enable CDN Container</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>List Metadata CDN Container</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Update CDN container metadata</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>CDN Streaming Container</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Purge CDN Object</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>Create Static Website</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
+				<td>&nbsp;</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td></tr>
+                        <tr>				
 				<td colspan="4">Cloud Block Storage</td></tr>
 			<tr>				
 				<td>&nbsp;</td>
@@ -392,123 +504,6 @@ The table below describes the current features available in the Openstack API an
 				<td>&nbsp;</td>
 				<td>Create Server attached to Cloud Network</td>
 				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td colspan="4">Files</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>List Containers</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Get Account Metadata</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>List Objects in Container</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Object Filters</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Create container</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Delete container</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Update container Metadata</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Get Object</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Create/Update object</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Large object support</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Chunking</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Copy object</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>delete object</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Get object metadata</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>List CDN Containers</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Enable CDN Container</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>List Metadata CDN Container</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Purge CDN Container</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Update CDN container metadata</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>CDN Streaming Container</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Purge CDN Object</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-			<tr>				
-				<td>&nbsp;</td>
-				<td>Create Static Website</td>
-				<td>&nbsp;</td>
 				<td>&nbsp;</td></tr>
 			<tr>				
 				<td>&nbsp;</td>
