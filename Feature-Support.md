@@ -252,34 +252,7 @@ The table below describes the current features available in the Openstack API an
 				<td>&nbsp;</td>
 				<td>&nbsp;</td>
 				<td>&nbsp;</td></tr>
-			<tr>
-				<td colspan="4">Cloud Networks</td></tr>
-			<tr>
-				<td>&nbsp;</td>
-				<td>Create Network</td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
-				<td>&nbsp;</td></tr>
-			<tr>
-				<td>&nbsp;</td>
-				<td>Delete Network</td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
-				<td>&nbsp;</td></tr>
-			<tr>
-				<td>&nbsp;</td>
-				<td>List Networks</td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
-				<td>&nbsp;</td></tr>
-			<tr>
-				<td>&nbsp;</td>
-				<td>Create Server attached to Cloud Network</td>
-				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
-				<td>&nbsp;</td></tr>
 			<tr>				
-				<td>&nbsp;</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td>
-				<td>&nbsp;</td></tr>
-                        <tr>				
 				<td colspan="4">Identity</td></tr>
 			<tr>				
 				<td>&nbsp;</td>
@@ -394,6 +367,33 @@ The table below describes the current features available in the Openstack API an
 				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
 				<td>&nbsp;</td></tr>
                         <tr>				
+				<td>&nbsp;</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td>
+				<td>&nbsp;</td></tr>
+                        <tr>
+				<td colspan="4">Cloud Networks</td></tr>
+			<tr>
+				<td>&nbsp;</td>
+				<td>Create Network</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>
+				<td>&nbsp;</td>
+				<td>Delete Network</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>
+				<td>&nbsp;</td>
+				<td>List Networks</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>
+				<td>&nbsp;</td>
+				<td>Create Server attached to Cloud Network</td>
+				<td><img src="http://c87551950a9ea8b9ff4a-3de1324fa419f1d38a3b4315c44fd19c.r96.cf1.rackcdn.com/status_1_sm.png" /></td>
+				<td>&nbsp;</td></tr>
+			<tr>				
 				<td>&nbsp;</td>
 				<td>&nbsp;</td>
 				<td>&nbsp;</td>
