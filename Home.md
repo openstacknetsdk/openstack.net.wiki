@@ -11,5 +11,6 @@ Here we will try to give you all the information you need to quickly get started
         - <a href="https://github.com/rackspace/openstack.net/wiki/Rackspace-Cloud-Block-Storage-Code-Samples">Cloud Block Storage</a>
         - <a href="https://github.com/rackspace/openstack.net/wiki/Rackspace-Cloud-Files-Code-Samples">Cloud Files</a>
 - Major Releases
-    - <a href="https://github.com/rackspace/openstack.net/wiki/V1.0-Release-Notes">v1.0 [Current]</a>
+    - <a href="https://github.com/rackspace/openstack.net/wiki/V1.0-Release-Notes">v1.0</a>
+    - <a href="https://github.com/rackspace/openstack.net/wiki/V1.1-Release-Notes">v1.1 [Current]</a>
 - <a href="https://github.com/rackspace/openstack.net/wiki/Copyright">Copyright/Licensing</a>
