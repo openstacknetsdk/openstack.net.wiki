@@ -26,7 +26,8 @@ Our samples below will assume the identity has been passed into the constructor.
 
 ```C#
 var networksProvider = new CloudNetworksProvider(cloudIdentity);
-var newNetwork = networksProvider.CreateNetwork("172.16.0.0/24", "your-network-name");
+var cidr = "172.16.0.0/24";
+var newNetwork = networksProvider.CreateNetwork(cidr, "your-network-name");
 ```
 
 This will return a `CloudNetwork` object with values for the newly created network that includes the unique `Id` of the network
@@ -77,4 +78,3 @@ var network = networksProvider.DeleteNetwork("c1a01b77-2808-4c40-8869-ea7c083617
 
 NOTE: If the network has any servers on it, this operation will fail and a ```UserAuthorizationException``` will be thrown.
 If the network has already been deleted, an ```ItemNotFoundException``` will be thrown.
-
