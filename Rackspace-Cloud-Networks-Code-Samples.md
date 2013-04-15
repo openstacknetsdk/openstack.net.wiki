@@ -2,11 +2,15 @@
 Sample code for working with the CloudNetworksProvider
 
 ## Authentication
-```CloudNetworksProvider``` requires a ```CloudIdentity``` instance for all operations, which can be created using _Username/Password_ or _Username/APIKey_.
+`CloudNetworksProvider` requires a `CloudIdentity` instance for all operations, which can be created using _Username/Password_ or _Username/APIKey_.
 
-`var cloudIdentity = new CloudIdentity() { Username = "username", Password = "password" };`
+```C#
+var cloudIdentity = new CloudIdentity() { Username = "username", Password = "password" };
+```
 or
-`var cloudIdentity = new CloudIdentity() { APIKey = "apikey", Username = "username" };`
+```C#
+var cloudIdentity = new CloudIdentity() { APIKey = "apikey", Username = "username" };
+```
 
 [For more information on IdentityProvider](https://github.com/rackspace/openstack.net/wiki/Rackspace-Identity-Code-Samples)
 
