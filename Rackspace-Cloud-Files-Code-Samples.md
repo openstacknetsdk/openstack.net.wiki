@@ -52,7 +52,7 @@ Here are the `ObjectStore` values.
 `var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`
 `ObjectStore containerDeleteResponse = cloudFilesProvider.DeleteContainer("Container Name");`
 
-Check the `containerDeleteResponse` for status `ObjectStore.ContainerDeleted` for container creation. 
+Check the `containerDeleteResponse` for status `ObjectStore.ContainerDeleted` for container deletion. 
 
 ### List Container in default region
 
