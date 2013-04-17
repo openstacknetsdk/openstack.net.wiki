@@ -25,6 +25,11 @@ Our samples below will assume the identity has been passed into the constructor.
 `var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`
 `ObjectStore createContainerResponse = cloudFilesProvider.CreateContainer("Container Name");`
 
+**Note**: If you don't pass in region, default region is assumed. Here is an example with region.
+
+`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`
+`ObjectStore createContainerResponse = cloudFilesProvider.CreateContainer("Container Name",region:"DFW");`
+
 Check the `createContainerResponse` for status `ObjectStore.ContainerCreated` for container creation.
 
 Here are the `ObjectStore` values.
