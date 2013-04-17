@@ -18,9 +18,6 @@ There are 2 ways to pass in the identity credentials to `CloudFilesProvider`:
 
 Our samples below will assume the identity has been passed into the constructor.
 
-[Test][Troubleshooting-ref]
-[Troubleshooting-ref]:##Troubleshooting
-
 ## Container
 ### Create Container
 
@@ -139,5 +136,5 @@ Check the `containerDeleteResponse` for status `ObjectStore.ContainerDeleted` fo
 `var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
 `cloudFilesProvider.PurgeObjectFromCDN("container name", "object name");`    
 
-##[Troubleshooting][Troubleshooting-ref]
-kjhkasjhfkjashdf
+##Troubleshooting
+Coming soon
