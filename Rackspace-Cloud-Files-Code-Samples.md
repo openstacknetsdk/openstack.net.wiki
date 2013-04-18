@@ -140,5 +140,5 @@ Check the `containerDeleteResponse` for status `ObjectStore.ContainerDeleted` fo
 ### Error:The user does not have access to the requested service or region.
 
 There is a possibility that default region is not set for your account. Try passing in the optional region parameter.
-
+For example:
 `cloudFileProvider.ListContainers(region: “DFW”);`    
