@@ -5,8 +5,8 @@ The table below describes the current features available in the Openstack API an
 2. Pull down the code, add the feature and create a pull request  :).  
 
 ### Versions and Release Notes
-* <a href="https://github.com/rackspace/openstack.net/wiki/V1.0-Release-Notes">v1.0</a>
-* <a href="https://github.com/rackspace/openstack.net/wiki/V1.1-Release-Notes">v1.1</a>
+* <a href="https://github.com/openstacknetsdk/openstack.net/wiki/V1.0-Release-Notes">v1.0</a>
+* <a href="https://github.com/openstacknetsdk/openstack.net/wiki/V1.1-Release-Notes">v1.1</a>
 
 ### Current Available Features 
 <table class="progress_tbl">
