@@ -5,9 +5,15 @@ Since all service endpoints use the identity service for authentication and auth
 #### Authenticate with username and password
 
 ```C#
+//Required namespaces
+using net.openstack.Providers.Rackspace;
+using net.openstack.Core.Providers;
+using net.openstack.Core.Exceptions.Response;
+
+//Code snippet
 try
 {
-    IIdentityProvider identityProvider = new Providers.Rackspace.IdentityProvider();
+    IIdentityProvider identityProvider = new CloudIdentityProvider();
     var userAccess = identityProvider.Authenticate(new RackspaceCloudIdentity
                                                        {
                                                            Username = "MyUserName", 
@@ -25,7 +31,7 @@ catch(ResponseException ex2)
 ```C#
 try
 {
-    IIdentityProvider identityProvider = new Providers.Rackspace.IdentityProvider();
+    IIdentityProvider identityProvider = new CloudIdentityProvider();
     var userAccess = identityProvider.Authenticate(new RackspaceCloudIdentity
                                                        {
                                                            Username = "MyUserName", 
@@ -44,10 +50,11 @@ By default, the US (default) cloud instance is used (This is the instance for al
 ```C#
 try
 {
-    IIdentityProvider identityProvider = new Providers.Rackspace.IdentityProvider();
+    IIdentityProvider identityProvider = new CloudIdentityProvider();
     var userAccess = identityProvider.Authenticate(new RackspaceCloudIdentity{
                                                         Username = "MyUserName", 
-                                                        Password = "MyPassword", CloudInstance =CloudInstance.UK});
+                                                        Password = "MyPassword", 
+                                                        CloudInstance =CloudInstance.UK});
 }
 catch(ResponseException ex2)
 {
@@ -63,7 +70,7 @@ retrieving details about a user is reserved for either admins, or the requesting
 ```C#
 try
 {
-    IIdentityProvider identityProvider = new Providers.Rackspace.IdentityProvider();
+    IIdentityProvider identityProvider = new CloudIdentityProvider();
     var identity = new RackspaceCloudIdentity{ Username = "MyUserName",   APIKey = "MyPassword" };
     var userDetails = identityProvider.GetUserByName(identity, "MyUserName");
 }
@@ -77,7 +84,7 @@ catch(ResponseException ex2)
 ```C#
 try
 {
-    IIdentityProvider identityProvider = new Providers.Rackspace.IdentityProvider();
+    IIdentityProvider identityProvider = new CloudIdentityProvider();
     var identity = new RackspaceCloudIdentity{ Username = "MyUserName",   APIKey = "MyPassword" };
     var userDetails = identityProvider.GetUser(identity, "UserId");
 }
@@ -96,7 +103,7 @@ These methods are only available to user that exist in the __identity:user-admin
 ```C#
 try
 {
-    IIdentityProvider identityProvider = new Providers.Rackspace.IdentityProvider();
+    IIdentityProvider identityProvider = new CloudIdentityProvider();
     var identity = new RackspaceCloudIdentity{ Username = "MyAdminUserName",   APIKey = "MyAdminPassword" };
     var userDetails = identityProvider.ListRoles(identity)
 }
