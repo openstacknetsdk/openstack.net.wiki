@@ -1,6 +1,8 @@
 #CloudBlockStorageProvider
 Here we will provide samples for basic operation on `CloudFilesProvider`.
 
+[![ScreenShot](http://464727617b0a4fbbb1d0-bf74c6f0bc9ac6e453304f392eca08d9.r73.cf1.rackcdn.com/block_storage.png)](http://soa.li/mRfTUWF)
+
 ```CloudBlockStorageProvider``` requires we pass in ```CloudIdentity```. 
 
 We can create ```CloudIdentity``` by passing any 2 combination. _Username/Password_ or _Username/APIKey_.
