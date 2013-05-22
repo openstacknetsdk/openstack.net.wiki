@@ -2,6 +2,8 @@
 
 Here we will provide samples for basic operations on `CloudServersProvider`.
 
+[![ScreenShot](http://464727617b0a4fbbb1d0-bf74c6f0bc9ac6e453304f392eca08d9.r73.cf1.rackcdn.com/servers.png)](http://soa.li/mPK4FMZ)
+
 `CloudServersProvider` requries we pass in `CloudIdentity`. We can create `CloudIdentity` by passing any 2 combination _Username/Password_ or _Username/APIKey_.
 
 `var cloudIdentity = new CloudIdentity() { Username = "username", Password = "password" };`
