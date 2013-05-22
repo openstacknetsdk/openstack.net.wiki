@@ -171,7 +171,7 @@ ObjectStore copyObjectResponse = cloudFilesProvider.CopyObject("source container
 ```c#
 var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);
 cloudFilesProvider.PurgeObjectFromCDN("container name", "object name");
-```  
+```
 
 ##Troubleshooting
 ### Error:The user does not have access to the requested service or region.
