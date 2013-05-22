@@ -5,11 +5,11 @@ Sample code for working with the `CloudNetworksProvider`
 
 `CloudNetworksProvider` requires a `CloudIdentity` instance for all operations, which can be created using _Username/Password_ or _Username/APIKey_.
 
-```C#
+```c#
 var cloudIdentity = new CloudIdentity() { Username = "username", Password = "password" };
 ```
 or
-```C#
+```c#
 var cloudIdentity = new CloudIdentity() { APIKey = "apikey", Username = "username" };
 ```
 
