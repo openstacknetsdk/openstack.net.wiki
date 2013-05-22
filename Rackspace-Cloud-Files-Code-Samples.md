@@ -4,11 +4,15 @@ Here we will provide samples for basic operation on `CloudFilesProvider`.
 
 [![ScreenShot](http://464727617b0a4fbbb1d0-bf74c6f0bc9ac6e453304f392eca08d9.r73.cf1.rackcdn.com/cloud_files.png)](http://soa.li/ssPouQd)
 
-```CloudFilesProvider``` requires we pass in ```CloudIdentity```. We can create ```CloudIdentity``` by passing any 2 combination. _Username/Password_ or _Username/APIKey_.
+`CloudServersProvider` requries we pass in `CloudIdentity`. We can create `CloudIdentity` by passing any 2 combination _Username/Password_ or _Username/APIKey_.
 
-`var cloudIdentity = new CloudIdentity() { Username = "username", Password = "password" };`
+```c#
+var cloudIdentity = new CloudIdentity() { Username = "username", Password = "password" };
+```
 or
-`var cloudIdentity = new CloudIdentity() { APIKey = "apikey", Username = "username" };`
+```c#
+var cloudIdentity = new CloudIdentity() { APIKey = "apikey", Username = "username" };
+```
 
 [For more information on IdentityProvider](https://github.com/rackspace/openstack.net/wiki/Rackspace-Identity-Code-Samples)
 
@@ -23,13 +27,17 @@ Our samples below will assume the identity has been passed into the constructor.
 ## Container
 ### Create Container
 
-`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`
-`ObjectStore createContainerResponse = cloudFilesProvider.CreateContainer("Container Name");`
+```c#
+var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);
+ObjectStore createContainerResponse = cloudFilesProvider.CreateContainer("Container Name");
+```
 
 **Note**: If you don't pass in region, default region is assumed. Here is an example with region.
 
-`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`
-`ObjectStore createContainerResponse = cloudFilesProvider.CreateContainer("Container Name",region:"DFW");`
+```c#
+var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);
+ObjectStore createContainerResponse = cloudFilesProvider.CreateContainer("Container Name",region:"DFW");
+```
 
 Check the `createContainerResponse` for status `ObjectStore.ContainerCreated` for container creation.
 
@@ -55,88 +63,115 @@ Here are the `ObjectStore` values.
 
 ### Delete Container
 
-`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`
-`ObjectStore containerDeleteResponse = cloudFilesProvider.DeleteContainer("Container Name");`
+```c#
+var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);
+ObjectStore containerDeleteResponse = cloudFilesProvider.DeleteContainer("Container Name");
+```
 
 Check the `containerDeleteResponse` for status `ObjectStore.ContainerDeleted` for container deletion. 
 
 ### List Container in default region
 
-`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`
-`IEnumerable<Container> containerList = cloudFilesProvider .ListContainers();`
+```c#
+var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);
+IEnumerable<Container> containerList = cloudFilesProvider .ListContainers();
+```
 
 ### List Container in specific region
 
-`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`
-`IEnumerable<Container> containerList = cloudFilesProvider.ListContainers(region:"ord");`
+```c#
+var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);
+IEnumerable<Container> containerList = cloudFilesProvider.ListContainers(region:"ord");
+```
 
 ### List Objects in Container
 
-`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`
-`IEnumerable<ContainerObject> containerObjectList = cloudFilesProvider.ListObjects("container name");`
+```c#
+var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);
+IEnumerable<ContainerObject> containerObjectList = cloudFilesProvider.ListObjects("container name");
+```
 
 ### Make Container Public (CDN Enable)
 
-`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
-`cloudFilesProvider.EnableCDNOnContainer("container name");`    
+```c#
+var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);
+cloudFilesProvider.EnableCDNOnContainer("container name");
+```
 
 ### Make Container Private (CDN Disable)
 
-`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
-`cloudFilesProvider.DisableCDNOnContainer("container name");`    
-
+```c#
+var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);
+cloudFilesProvider.DisableCDNOnContainer("container name"); 
+```
 ### Enable Static on Container
 
-`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
-`cloudFilesProvider.EnableStaticWebOnContainer("container name", "web index", "web error",`    
-`"web listings css", "web listing");`    
+```c#
+var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);
+cloudFilesProvider.EnableStaticWebOnContainer("container name", "web index", "web error", "web listings css", "web listing");
+
+```
 
 ### Disable Static on Container
 
-`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
-`cloudFilesProvider.DisableStaticWebOnContainer("container name");`    
-
+```c#
+var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);
+cloudFilesProvider.DisableStaticWebOnContainer("container name");
+```
 
 ## Files (Objects)
 
 ### Creating Objects from Stream
 
-`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
-`string fileName = "file_name.jpg";`    
-`Stream stream = System.IO.File.OpenRead("c:\filepath\file_name.jpg");`    
-`stream.Position = 0;`    
-`cloudFilesProvider.CreateObject("container name", stream, fileName);`    
+```c#
+var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);
+var fileName = "file_name.jpg";
+using(var stream = System.IO.File.OpenRead("c:\filepath\file_name.jpg")){
+    cloudFilesProvider.CreateObject("container name", stream, "object_save_name.jpg");
+}
+```
 
 ### Creating Objects from File
 
-`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
-`cloudFilesProvider.CreateObjectFromFile("container name", @"c:\directory\test.jpg", "test.jpg");`    
+```c#
+var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);
+cloudFilesProvider.CreateObjectFromFile("container name", @"c:\directory\test.jpg", "test.jpg");
+```
 
 ### Save Object to File
 
-`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
-`cloudFilesProvider.GetObjectSaveToFile("container name", @"c:\save Directory\", "test.jpg");`    
+```c#
+var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);
+cloudFilesProvider.GetObjectSaveToFile("container name", @"c:\\save Directory\\", "test.jpg");
+```
 
 ### Delete Object
 
-`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
-`ObjectStore deleteObjectResponse = cloudFilesProvider.DeleteObject("container name", "test.jpg");`    
+```c#
+var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);
+ObjectStore deleteObjectResponse = cloudFilesProvider.DeleteObject("container name", "test.jpg");
+```
 
 ### Copy Object from one container to another
 
-`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
-`ObjectStore copyObjectResponse = cloudFilesProvider.CopyObject("source container name", "source object`     `name", "destination container name", "destination object name");`   
+```c#
+var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);
+ObjectStore copyObjectResponse = cloudFilesProvider.CopyObject("source container name", "source object name", "destination container name", "destination object name");
+```
 
 ### Copy Object from one container to another using Internal URL
 
-`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
-`ObjectStore copyObjectResponse = cloudFilesProvider.CopyObject("source container name", "source object`    
- `name", "destination container name", "destination object name", useInternalUrl:true);`    
+```c#
+var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);
+ObjectStore copyObjectResponse = cloudFilesProvider.CopyObject("source container name", "source object name", "destination container name", "destination object name", useInternalUrl:true);
+```
 
 ### Purge Public Object from container
 
-`var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);`    
-`cloudFilesProvider.PurgeObjectFromCDN("container name", "object name");`    
+```c#
+var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);
+cloudFilesProvider.PurgeObjectFromCDN("container name", "object name");
+```  
 
 ##Troubleshooting
 ### Error:The user does not have access to the requested service or region.
