@@ -6,7 +6,7 @@ Since all service endpoints use the identity service for authentication and auth
 ## User Authentication
 #### Authenticate with username and password
 
-```C#
+```c#
 //Required namespaces
 using net.openstack.Providers.Rackspace;
 using net.openstack.Core.Providers;
@@ -30,7 +30,7 @@ catch(ResponseException ex2)
 
 ##### Authenticate with username and API key
 
-```C#
+```c#
 try
 {
     IIdentityProvider identityProvider = new CloudIdentityProvider();
@@ -49,7 +49,7 @@ catch(ResponseException ex2)
 By default, the US (default) cloud instance is used (This is the instance for all Cloud Regions __EXCEPT__ LON.  All future cloud instances will be in US (default) the cloud region).  If you need to target the LON cloud instance, you only need to pass in the CloudInstance.UK
 
 ##### Authenticate at the LON cloud instance.
-```C#
+```c#
 try
 {
     IIdentityProvider identityProvider = new CloudIdentityProvider();
@@ -69,7 +69,7 @@ retrieving details about a user is reserved for either admins, or the requesting
 
 ### Basic user methods
 #### Retrieve user details by username
-```C#
+```c#
 try
 {
     IIdentityProvider identityProvider = new CloudIdentityProvider();
@@ -83,7 +83,7 @@ catch(ResponseException ex2)
 ```
 
 #### Retrieve user details by user id
-```C#
+```c#
 try
 {
     IIdentityProvider identityProvider = new CloudIdentityProvider();
@@ -102,7 +102,7 @@ These methods are only available to user that exist in the __identity:user-admin
 #### Add User
 
 #### List all global Roles
-```C#
+```c#
 try
 {
     IIdentityProvider identityProvider = new CloudIdentityProvider();
