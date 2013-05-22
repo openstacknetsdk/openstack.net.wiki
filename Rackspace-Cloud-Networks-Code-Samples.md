@@ -1,7 +1,8 @@
 # Cloud Networks Provider
-Sample code for working with the CloudNetworksProvider
+Sample code for working with the `CloudNetworksProvider`
 
-## Authentication
+[![ScreenShot](http://464727617b0a4fbbb1d0-bf74c6f0bc9ac6e453304f392eca08d9.r73.cf1.rackcdn.com/networks.png)](http://soa.li/UKYSVwd)
+
 `CloudNetworksProvider` requires a `CloudIdentity` instance for all operations, which can be created using _Username/Password_ or _Username/APIKey_.
 
 ```C#
