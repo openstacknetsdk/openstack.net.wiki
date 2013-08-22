@@ -1,7 +1,9 @@
-#Getting Started with the OpenStack .NET SDK
+# Getting Started with the OpenStack .NET SDK #
 
 ### About this document
 This document will describe the steps required (including sample code) to allow a .NET developer to use the OpenStack .NET Software Development Kit (SDK). It assumes no prior knowledge of OpenStack and a very basic understanding of Cloud Computing in general.
+
+Hint: Check on this document on a regular basis, as it will continue to grow.
 
 #### This document has the following sections:
 
@@ -12,11 +14,18 @@ This document will describe the steps required (including sample code) to allow 
 - Section 5. Creating A Content Delivery Network (CDN)
 - Section 6: Creating A Network Of Servers
 - Section 7: Implementing AutoScale
-- Section 8: Advanced Topics
+- Appendix A: Useful Techniques
 
 # Section 1: Installing The SDK
 
-The OpenStack .NET SDK is installed by using the Nuget Package Manager, which is included with Visual Studio. You can install the SDK from the menu or from the Command window.
+The OpenStack .NET SDK is installed by using the NuGet Package Manager, which is included with Visual Studio. You can install the SDK from the menu or from the Command window. 
+
+To use the Command windows, follow the menu path "Tools --> Library Package Manager --> Package Manager Console". After the Package Manager Console opens, type "Install-Package openstack.net" and press Enter to add openstack.net and its dependencies to your solution.
+
+To use the graphical interface, follow the menu path "Tools --> Library Package Manager --> Manage NuGet Packages for Solution...", then search for "openstack.net" in the Online packages. Click the Install button and openstack.net and its dependencies will be added to your solution.
+
+### Sample Code ###
+Sample code can be installed as well using the NuGet Package Manager. Search for OpenStackSampleCode and follow the installation method used for the SDK.
 
 # Section 2: Getting A Server Up And Running
 ### There are several parts to OpenStack computing. They include:
@@ -348,10 +357,10 @@ Then, you create servers and place them into one or more networks.
 
 # Section 7: Implementing AutoScale
 
-AutoScale is magic. That's all it is right now. More to come.
+(not yet implemented)
 
 
-# Section 8: Advanced Topics
+# Appendix A: Useful Techniques
 
 ##Waiting for a server to become active
 When you create a server, it may take a few minutes for it to become active. The image must be installed, the server booted and configured, and all the network connections made active -- just a few of the things going on under the covers.
