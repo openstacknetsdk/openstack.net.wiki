@@ -62,11 +62,11 @@ Sample code can be installed as well using the NuGet Package Manager. Search for
 Some of the parts of OpenStack have names:
 
 - Identity = "Keystone"
-- Servers, or Compute = "Nova"
+- Cloud Servers, or Compute = "Nova"
 - Cloud Files, or Object storage = "Swift"
 - Block Storage = "Cinder"
 - Images = "Glance"
-- Networking, including DNS = "Neutron"
+- Networking = "Neutron"
 - Dashboard, or Monitoring = "Horizon"
 
 Two get a server up and running, we need to deal Keystone and Nova.
@@ -95,7 +95,7 @@ Once the Identity object is created, it is then used to create the Provider obje
 
 The following example (Example 2) uses the Identity object to demonstrate how to create a Provider object. Note that the Identity object is included when the Provider is instantiated. This allows us to make subsequent calls without needing to include the Identity every time.
 
-```
+```csharp
 _provider = new CloudServersProvider(_cloudIdentity);
 ```
 
@@ -105,7 +105,7 @@ Now that we have a Provider object, we can use it to perform cloud tasks (which 
 
 The following example (Example 2) demonstrates how to spin up a server. It's not important (yet) that you fully understand this example, only that the principle is clearly understood: The Provider is where you do most of the work.
 
-```
+```csharp
 NewServer newServer = _provider.CreateServer(serverName, imageId, flavorId);
 ```
 
@@ -137,16 +137,18 @@ Because of this, while spinning up a server is, indeed, "one line of code", you 
 
 The following code example, Example 4, will show you a list of Images, their ID, and some related information.
 
-	IEnumerable<ServerImage> listOfImages = _provider.ListImagesWithDetails();
-	String hline = new String('-', 70);
+```csharp
+IEnumerable<ServerImage> listOfImages = _provider.ListImagesWithDetails();
+String hline = new String('-', 70);
 				
-	foreach (ServerImage anImage in listOfImages) {
-		Console.WriteLine(hline);
-		Console.WriteLine("Image: {0}", anImage.Name);
-		Console.WriteLine("\tID:\t{0}", anImage.Id);
-		Console.WriteLine("\tDisk:\t{0} GB", anImage.MinDisk.ToString());
-		Console.WriteLine("\tRAM:\t{0} MB", anImage.MinRAM);
-	}
+foreach (ServerImage anImage in listOfImages) {
+	Console.WriteLine(hline);
+	Console.WriteLine("Image: {0}", anImage.Name);
+	Console.WriteLine("\tID:\t{0}", anImage.Id);
+	Console.WriteLine("\tDisk:\t{0} GB", anImage.MinDisk.ToString());
+	Console.WriteLine("\tRAM:\t{0} MB", anImage.MinRAM);
+}
+```
 
 *Example 4*
 
@@ -192,7 +194,7 @@ You can wait for the server to become operational by using the method "WaitForAc
 
 Given that, the following code (Example 4) will create an object of type "Identity", an object of type "Provider", and then create a server.
 
-<pre lang="C#"><code>
+```csharp
 using System;
 using System.Collections.Generic;
 
@@ -250,7 +252,7 @@ namespace GettingStarted
 				
 	}
 }
-</code></pre>
+```
 
 _Example 5_
 
@@ -258,7 +260,7 @@ We've seen how to create a server using an off-the-shelf configuration by specif
 
 Well, we can. In the next section, Creating And Using A Server Image, we'll learn how to create an Image of a server and then use that Image to create a new server.
 
-# Section 3: Creating And Using A Server Image
+# Creating And Using A Server Image
 
 One of the strengths of cloud computing includes the ability to add processing power by adding servers to the network. But quickly spinning up a server and then spending hours to configure it is antithetical to the idea of the cloud. A better way would be to configure one server (adding software, adjusting the server's configuration, etc), take a snapshot of it, and use that snapshot to create additional servers in the future.
 
@@ -276,12 +278,18 @@ The Image is quite simple: You create a server, make the configuration changes y
 #### How to create and save an image
 Creating an Image is easy; It is literally one line of code.
 
-	server.CreateSnapshot("imageNameGoesHere");
+```csharp
+server.CreateSnapshot("imageNameGoesHere");
+```
+
 *Example 6: Creating an Image of a server*
 
 You can also add metadata to the image, which is helpful when you have multiple images. For example, you may wish to add metadata that identifies a server as being related to a certain project or application. The code is straightforward; you specify a key and a value. You can add up to five metadata items to an Image.
 
-	image.AddMetadata("application", "StockTickerV3");
+```csharp
+image.AddMetadata("application", "StockTickerV3");
+```
+
 *Example 7: Adding metadata to an Image*
 
 #### How to use an Image
@@ -291,7 +299,7 @@ For example, going back to the code in Example 5, you simply supply the ImageId 
 
 
 
-# Section 4: Storing Files In The Cloud
+# Storing Files In The Cloud
 
 Files can, of course, be stored on a server. Typically, developers will use an FTP Server and client to upload and download files from a server.
 
@@ -303,17 +311,22 @@ Cloud files are stored in Containers, a virtual collection that you name. For ex
 
 The following example code demonstrates how to create a Container:
 
-	// Get a list of containers
-	// Notice: Cloud *Files* Provider instead of the previous
-	// Cloud *Servers* Provider.
+```csharp
+// Get a list of containers
+// Notice: Cloud *Files* Provider instead of the previous
+// Cloud *Servers* Provider.
 				
-	CloudFilesProvider cfp = new CloudFilesProvider(_cloudIdentity);
-	cfp.CreateContainer("MarketingVideos");
+CloudFilesProvider cfp = new CloudFilesProvider(_cloudIdentity);
+cfp.CreateContainer("MarketingVideos");
+```
+
 *Example 8: Creating a cloud files container*
 
 The following example code demonstrates how to upload a file into the Container created in Example 8:
 
-	cfp.CreateObjectFromFile("MarketingVideos", @"C:\ToBeUploaded\ChicagoCampaign_Q22015.mp4","ChicagoCampaignVideo");
+```csharp
+cfp.CreateObjectFromFile("MarketingVideos", @"C:\ToBeUploaded\ChicagoCampaign_Q22015.mp4","ChicagoCampaignVideo");
+```
 
 *Example 9: Uploading a video file to a cloud file Container*
 
@@ -323,92 +336,60 @@ After creating a container and uploading a file, the file is available for priva
 
 But what if you wish to make the file available publicly, to those outside of your network? To do that, you'll need to create a Content Delivery Network.
 
-# Section 5: Creating A Content Delivery Network (CDN)
+# Creating A Content Delivery Network (CDN)
 
 A Content Delivery Network, or CDN, is one of the more powerful features of cloud computing. A CDN allows a file to be uploaded and made publicly available. From that point, the file is replicated across the cloud by the provider. You have links with which to share access to the file, with the location of the file being spread across the provider's network, which helps with performance. Popular online services such as YouTube, Instagram, or Flickr use CDNs to increase their speed of delivery, as file access is directed to the nearest location instead of a central storage location.
 
 The following code allows you to enable the CDN feature for a container. Note that the ttl (Time To Live) value of 259200 is 72 hours; this determines how long the CDN will wait before looking for new versions of files.
 
-	cfp.EnableCDNOnContainer("MarketingVideos", 259200);
+```csharp
+cfp.EnableCDNOnContainer("MarketingVideos", 259200);
+```
 
 *Example 10:Enabling a CDN*
 
 Once a file container has been CDN-enabled, you then have links with which to share the files. You can use the container links and append the object names to share files. The following example demonstrates how to access the URI properties for a container.
 
-
-	// Get a list of containers
-	CloudFilesProvider cfp = new CloudFilesProvider(_cloudIdentity);
+```csharp
+// Get a list of containers
+CloudFilesProvider cfp = new CloudFilesProvider(_cloudIdentity);
 				
-	IEnumerable<ContainerCDN> listOfContainers = cfp.ListCDNContainers();
-	Console.WriteLine("--------- CDN Containers ------------");
+IEnumerable<ContainerCDN> listOfContainers = cfp.ListCDNContainers();
+Console.WriteLine("--------- CDN Containers ------------");
 				
-	foreach (ContainerCDN ctnr in listOfContainers) {
+foreach (ContainerCDN ctnr in listOfContainers) {
 					
-		if (ctnr.CDNEnabled) {
+	if (ctnr.CDNEnabled) {
 
-			Console.WriteLine("Container Name: {0}",ctnr.Name);
-			Console.WriteLine("\tiOS Streaming URI: {0}", ctnr.CDNIosUri);
-			Console.WriteLine("\tHTTPS URI: {0}", ctnr.CDNSslUri);
-			Console.WriteLine("\tStreaming URI: {0}", ctnr.CDNStreamingUri);
-			Console.WriteLine("\tHTTP URI: {0}", ctnr.CDNUri);
+		Console.WriteLine("Container Name: {0}",ctnr.Name);
+		Console.WriteLine("\tiOS Streaming URI: {0}", ctnr.CDNIosUri);
+		Console.WriteLine("\tHTTPS URI: {0}", ctnr.CDNSslUri);
+		Console.WriteLine("\tStreaming URI: {0}", ctnr.CDNStreamingUri);
+		Console.WriteLine("\tHTTP URI: {0}", ctnr.CDNUri);
 						
-			IEnumerable<ContainerObject> listOfCO = cfp.ListObjects(ctnr.Name);
+		IEnumerable<ContainerObject> listOfCO = cfp.ListObjects(ctnr.Name);
 						
-			foreach (ContainerObject co in listOfCO) {
+		foreach (ContainerObject co in listOfCO) {
 							
-				Console.WriteLine("Object details...");
-				Console.WriteLine("--> {0} ({1})",co.Name,co.ContentType);
-				Console.WriteLine("Link, URI --> {0}/{1}", ctnr.CDNUri, co.Name);
-			}
-
+			Console.WriteLine("Object details...");
+			Console.WriteLine("--> {0} ({1})",co.Name,co.ContentType);
+			Console.WriteLine("Link, URI --> {0}/{1}", ctnr.CDNUri, co.Name);
 		}
+
 	}
+}
+```
 
 *Example 11: Viewing CDN Containers and their contents*
 
-# Section 6: Creating A Network Of Servers
+# Creating A Network Of Servers
+
+(this section is obviously not finished)
 
 You can create a network of servers.
 
 First, you create the network.
 
 Then, you create servers and place them into one or more networks.
-
-
-# Section 7: Implementing AutoScale
-
-(not yet implemented)
-
-
-# Appendix A: Useful Techniques
-
-##Waiting for a server to become active
-When you create a server, it may take a few minutes for it to become active. The image must be installed, the server booted and configured, and all the network connections made active -- just a few of the things going on under the covers.
-
-The OpenStack SDK exposes a method that allows you to wait for a server, getting updates on its progress that you can then report to any user interface. The following code, Example 12, demonstrates this.
-
-
-
-	private static NewServer SpinUpAServer(string serverName, string imageGUID, string flavorID)
-		{
-			Console.WriteLine("	About to Spin Up a new Server...");
-			
-	  		Metadata metaData = new Metadata(); // Max 5 metadata items
-			metaData.Add("Nickname","ThisIsANickname");
-			
-			NewServer newServer = _provider.CreateServer(serverName, imageGUID, flavorID, "MANUAL", metaData);
-			Console.WriteLine("	While you're waiting, make note of your Administrator password: {0}", newServer.AdminPassword);
-			
-			newServer.WaitForActive(30, 25000, WriteStatus);
-
-			return newServer;
-		}
-
-	private static void WriteStatus(int pct){
-		Console.WriteLine("{0}%",pct);
-		}
-*Example 12: Waiting for a server to become active*
-
-
 
 \### END ###
