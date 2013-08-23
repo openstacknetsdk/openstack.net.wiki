@@ -7,27 +7,44 @@ Hint: Check on this document on a regular basis, as it will continue to grow.
 
 #### This document has the following sections:
 
-- Section 1. Installing The SDK
-- Section 2. Getting A Server Up And Running
-- Section 3. Creating And Using A Server Image
-- Section 4. Storing Files In The Cloud
-- Section 5. Creating A Content Delivery Network (CDN)
-- Section 6: Creating A Network Of Servers
-- Section 7: Implementing AutoScale
-- Appendix A: Useful Techniques
+- Requirements
+- Credentials
+- Installing The SDK
+- Getting A Server Up And Running
+- Creating And Using A Server Image
+- Storing Files In The Cloud
+- Creating A Content Delivery Network (CDN)
+- Creating A Network Of Servers
+- Implementing AutoScale
+- Useful Techniques
 
-# Section 1: Installing The SDK
+# Requirements #
+
+Microsoft .NET Framework 4.0.
+
+The SDK has also seen limited used with Mono.
+
+# Credentials #
+
+To obtain credentials for the US Rackspace Cloud, please sign up for an account at [US Rackspace Open Cloud](https://cart.rackspace.com/cloud/). Once an account is created, you can login to the [Cloud Control Panel (US)](https://mycloud.rackspace.com), find your credentials by clicking on your username in the top right corner, and then select API keys.
+
+Likewise, you can create an account on our UK Rackspace Open Cloud by signing up at [UK Rackspace Open Cloud](https://buyonline.rackspace.co.uk/cloud/userinfo?type=normal) and then logging into [Cloud Control Panel (UK)](https://mycloud.rackspace.co.uk/#).
+
+You will use your credentials when you interact with OpenStack.
+
+# Installing The SDK
 
 The OpenStack .NET SDK is installed by using the NuGet Package Manager, which is included with Visual Studio. You can install the SDK from the menu or from the Command window. 
 
-To use the Command windows, follow the menu path "Tools --> Library Package Manager --> Package Manager Console". After the Package Manager Console opens, type "Install-Package openstack.net" and press Enter to add openstack.net and its dependencies to your solution.
+To use the Command windows, follow the menu path "Tools &rarr; Library Package Manager &rarr; Package Manager Console". After the Package Manager Console opens, type `Install-Package openstack.net` and press Enter to add openstack.net and its dependencies to your solution.
 
-To use the graphical interface, follow the menu path "Tools --> Library Package Manager --> Manage NuGet Packages for Solution...", then search for "openstack.net" in the Online packages. Click the Install button and openstack.net and its dependencies will be added to your solution.
+To use the graphical interface, follow the menu path "Tools &rarr; Library Package Manager &rarr; Manage NuGet Packages for Solution...", then search for "openstack.net" in the Online packages. Click the Install button and openstack.net and its dependencies will be added to your solution.
 
 ### Sample Code ###
+
 Sample code can be installed as well using the NuGet Package Manager. Search for OpenStackSampleCode and follow the installation method used for the SDK.
 
-# Section 2: Getting A Server Up And Running
+# Getting A Server Up And Running
 ### There are several parts to OpenStack computing. They include:
 - Provider and Identity
 - Servers
@@ -69,16 +86,18 @@ When working with cloud objects, you can use your Identity in one of two ways:
 
 The following example (Example 1) demonstrates how to create an Identity object.
 
-
-	_cloudIdentity = new CloudIdentity(){Username = "username", APIKey = "700xxx74be13c93e3cedb702fc8b3ds245"};
-
+```csharp
+_cloudIdentity = new CloudIdentity(){Username = "username", APIKey = "700xxx74be13c93e3cedb702fc8b3ds245"};
+```
 _Example 1_
 
 Once the Identity object is created, it is then used to create the Provider object. The Provider object allows you to perform cloud tasks such as spin up a server, upload a file, etc.
 
 The following example (Example 2) uses the Identity object to demonstrate how to create a Provider object. Note that the Identity object is included when the Provider is instantiated. This allows us to make subsequent calls without needing to include the Identity every time.
 
-	_provider = new CloudServersProvider(_cloudIdentity);
+```
+_provider = new CloudServersProvider(_cloudIdentity);
+```
 
 _Example 2_
 
@@ -86,8 +105,9 @@ Now that we have a Provider object, we can use it to perform cloud tasks (which 
 
 The following example (Example 2) demonstrates how to spin up a server. It's not important (yet) that you fully understand this example, only that the principle is clearly understood: The Provider is where you do most of the work.
 
-
-	NewServer newServer = _provider.CreateServer(serverName, imageId, flavorId);
+```
+NewServer newServer = _provider.CreateServer(serverName, imageId, flavorId);
+```
 
 _Example 3_
 
