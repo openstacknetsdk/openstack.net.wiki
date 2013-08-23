@@ -3,8 +3,6 @@
 ### About this document
 This document will describe the steps required (including sample code) to allow a .NET developer to use the OpenStack .NET Software Development Kit (SDK). It assumes no prior knowledge of OpenStack and a very basic understanding of Cloud Computing in general.
 
-Hint: Check on this document on a regular basis, as it will continue to grow.
-
 #### This document has the following sections:
 
 - Requirements
@@ -15,8 +13,6 @@ Hint: Check on this document on a regular basis, as it will continue to grow.
 - Storing Files In The Cloud
 - Creating A Content Delivery Network (CDN)
 - Creating A Network Of Servers
-- Implementing AutoScale
-- Useful Techniques
 
 # Requirements #
 
@@ -42,7 +38,7 @@ To use the graphical interface, follow the menu path "Tools &rarr; Library Packa
 
 ### Sample Code ###
 
-Sample code can be installed as well using the NuGet Package Manager. Search for OpenStackSampleCode and follow the installation method used for the SDK.
+Sample code can be installed as well using the NuGet Package Manager. Search for "OpenStackSampleCode" and follow the installation method used for the SDK.
 
 # Getting A Server Up And Running
 ### There are several parts to OpenStack computing. They include:
@@ -57,7 +53,6 @@ Sample code can be installed as well using the NuGet Package Manager. Search for
 - Databases
 - Backup
 - Monitoring
-- AutoScale
 
 Some of the parts of OpenStack have names:
 
@@ -87,7 +82,7 @@ When working with cloud objects, you can use your Identity in one of two ways:
 The following example (Example 1) demonstrates how to create an Identity object.
 
 ```csharp
-_cloudIdentity = new CloudIdentity(){Username = "username", APIKey = "700xxx74be13c93e3cedb702fc8b3ds245"};
+_cloudIdentity = new CloudIdentity(){Username = "username", APIKey = "api_key_goes_here"};
 ```
 _Example 1_
 
