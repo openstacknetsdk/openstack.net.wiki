@@ -1,4 +1,4 @@
-# Getting Started with the OpenStack .NET SDK #
+# Getting Started with the OpenStack SDK for Microsoft .NET #
 
 ### About this document
 This document will describe the steps required (including sample code) to allow a .NET developer to use the OpenStack .NET Software Development Kit (SDK). It assumes no prior knowledge of OpenStack and a very basic understanding of Cloud Computing in general.
@@ -185,7 +185,7 @@ _Table 2_
 ### Important
 It is important to note that when you call the method "CreateServer", OpenStack will launch the server creation at the endpoint (i.e. where your server will be) and continue. While the method may be successful, it is not finished running. For example, it may take a few minutes for the server to be fully operational, while the virtual system is provisioned, the operating system is loaded and booted, and any additional software (as part of the Image, described later) is loaded.
 
-You can wait for the server to become operational by using the method "WaitForActive", which is covered in the section "Advanced Topics".
+You can wait for the server to become operational by using the method "WaitForActive", which is covered in the document "OpenStack SDK for Microsoft .NET: Advanced Topics".
 
 Given that, the following code (Example 4) will create an object of type "Identity", an object of type "Provider", and then create a server.
 
@@ -203,8 +203,8 @@ namespace GettingStarted
 	class Program
 	{
 
-		public static CloudIdentity			_cloudIdentity;
-		public static CloudServersProvider 	_provider;
+		public static CloudIdentity _cloudIdentity;
+		public static CloudServersProvider _provider;
 
 		public static void Main(string[] args)
 		{
@@ -214,15 +214,15 @@ namespace GettingStarted
 				Console.WriteLine("GettingStarted program execution has started...");
 				
 				// Create Identity
-				Console.WriteLine(" Creating Identity...");
+				Console.WriteLine("Creating Identity...");
 				_cloudIdentity = new CloudIdentity(){Username = "your_username", APIKey = "your_APIKey"};
 				
 				// Create Provider
-				Console.WriteLine("	Creating Provider...");
+				Console.WriteLine("Creating Provider...");
 				_provider = new CloudServersProvider(_cloudIdentity);
 				
 				// Spin up a new Server
-				Console.WriteLine("	Creating Server...");
+				Console.WriteLine("Creating Server...");
 
 				Metadata metaData = new Metadata();	// Add some metadata just because we can
 				metaData.Add("Description", "Example 4 - Getting Started");
