@@ -379,12 +379,41 @@ foreach (ContainerCDN ctnr in listOfContainers) {
 
 # Creating A Network Of Servers
 
-(this section is obviously not finished)
+When creating multiple servers, it may be desirable to put them into networks. For example, you could spin up servers for development or testing, each in their own network (e.g. "DevNet" and "TestNet").
 
-You can create a network of servers.
+When putting servers into a network, *you must create the network prior to creating the servers* that will be a part of that network.
 
-First, you create the network.
+After that, adding a server to a network is a simple as specifying the network ID when creating the server.
 
-Then, you create servers and place them into one or more networks.
+When creating a network, you will need to specify the Classless Inter-Domain Routing (CIDR) blocks, for example, "10.1.0.0/24". You will also specify a name for the network, something that has meaning to you -- again, "DevNet" and "TestNet" might be good examples.
+
+The following sample code shows how to create a network.
+
+```csharp
+// Create Network Provider
+Console.Write("Creating Network...");
+CloudNetworksProvider cnp = new CloudNetworksProvider(cloudId);
+CloudNetwork cn = cnp.CreateNetwork("10.1.0.0/24", networkname);
+Console.Write("Done.\n");
+```
+*Example 12: Creating a network*
+
+Now, given the above example, we use the network ID when creating a server. Note that, like the flavor ID, you'll need to somehow list the network IDs and choose one, or else copy and paste it into code. It's not something easy to remember.
+
+```csharp
+// Create Provider
+Console.Write("Creating Server {0}...", servername);
+CloudServersProvider csp = new CloudServersProvider(cloudId);
+
+// Create and populate the list of networks to join
+List<Guid> networkList = new List<Guid>();
+networkList.Add(new Guid(networkId));
+IEnumerable<Guid> networks = networkList;
+
+NewServer newServer = csp.CreateServer(servername, imageId, flavorId, region: region, networks: networks);
+Console.Write("Done.\n");
+Console.WriteLine("Administrator Password for new server {0} is {1}", servername, newServer.AdminPassword);
+
+```
 
 \### END ###
