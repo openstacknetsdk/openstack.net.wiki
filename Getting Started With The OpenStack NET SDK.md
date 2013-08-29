@@ -51,7 +51,6 @@ Sample code can be installed as well using the NuGet Package Manager. Search for
 - Load Balancers
 - Content Delivery Network (or CDN)
 - Databases
-- Backup
 - Monitoring
 
 Some of the parts of OpenStack have names:
@@ -64,7 +63,7 @@ Some of the parts of OpenStack have names:
 - Networking = "Neutron"
 - Dashboard, or Monitoring = "Horizon"
 
-Two get a server up and running, we need to deal Keystone and Nova.
+To get a server up and running, we need to use Keystone and Nova.
 
 
 ## Keystone: Provider and Identity
