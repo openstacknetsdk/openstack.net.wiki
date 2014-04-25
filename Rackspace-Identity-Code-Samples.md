@@ -1,7 +1,7 @@
 # Identity service (keystone)
 Since all service endpoints use the identity service for authentication and authorization, we will start here.
 
-[![ScreenShot](http://464727617b0a4fbbb1d0-bf74c6f0bc9ac6e453304f392eca08d9.r73.cf1.rackcdn.com/identity.png)](http://soa.li/yfLUExU)
+[![ScreenShot](http://464727617b0a4fbbb1d0-bf74c6f0bc9ac6e453304f392eca08d9.r73.cf1.rackcdn.com/identity.png)](http://openstacknetsdk.org/identity.html)
 
 ## User Authentication
 #### Authenticate with username and password
