@@ -1,8 +1,8 @@
 OpenStack.NET was originally developed in house at Rackspace and it shows... But soon that will change! 
 
-During the 1.5.x releases Rackspace solutions will be isolated and copied into a new [Rackspace .NET SDK](https://github.com/rackspace/rackspace.net) project. When that process is complete, OpenStack.NET v2.0 will be pure OpenStack and any providers (such as HP or Rackspace) can build on top of that with their own package.
+During the 1.5.x releases Rackspace solutions will be isolated and copied into a new [Rackspace .NET SDK](https://github.com/rackspace/rackspace.net) project. When that process is complete, OpenStack.NET v2.0 will be pure OpenStack and companies such as Rackspace and HP can build on top of that with their own package.
 
-The goal is to make it easier to contribute to OpenStack.NET, without dealing with any company's specific concerns. This also lets each provider add support for their non-OpenStack solutions without mucking up OpenStack.NET. A win-win!
+The goal is to make it easier to contribute to OpenStack.NET, without dealing with any company's specific concerns. This also lets each company add support for their non-OpenStack solutions without mucking up OpenStack.NET. A win-win!
 
 The roadmap is outlined in the [OpenStack.NET 1.5.x milestones](https://github.com/openstacknetsdk/openstack.net/milestones) and the [Rackspace .NET SDK 0.x milestones](https://github.com/rackspace/rackspace.net/milestones).
 
