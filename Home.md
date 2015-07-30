@@ -2,6 +2,8 @@ Welcome to the openstack.net wiki!
 
 Here we will try to give you all the information you need to quickly get started with the openstack.net SDK.  If there are any examples missing, or you have questions or requests, please feel free to [contact us](mailto:openstack.net@lists.rackspace.com).
 
+## 1.5.x Migration FAQ
+We are embarking upon a series of releases to [disentangle OpenStack.NET from Rackspace](Rackspace-and-OpenStack.NET).
 ## Contents
 
 - [Feature Support](wiki/Feature-Support)
