@@ -12,8 +12,4 @@ Here we will try to give you all the information you need to quickly get started
         - [Cloud Block Storage](wiki/Rackspace-Cloud-Block-Storage-Code-Samples)
         - [Cloud Files](wiki/Rackspace-Cloud-Files-Code-Samples)
         - [Cloud Networks](wiki/Rackspace-Cloud-Networks-Code-Samples)
-- Major Releases
-    - [v1.0](wiki/V1.0-Release-Notes)
-    - [v1.1 (Current)](wiki/V1.1-Release-Notes)
-    - [v2.0 (Goals / Under Development)](wiki/V2.0)
 - [Copyright/Licensing](wiki/Copyright)
