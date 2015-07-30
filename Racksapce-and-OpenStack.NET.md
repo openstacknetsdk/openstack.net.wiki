@@ -27,3 +27,8 @@ The first release for v2.0 will see any Rackspace specific services removed from
 
 ## Do I have to migrate to v2.0?
 Nope! If you are happy with the existing set of supported features, then feel free to stay on the 1.3 release. Just keep in mind that no new development is going to be added to the 1.3 release.
+
+## Will OpenStack.NET continue to be actively developed?
+YES! In fact, support for vanilla OpenStack should improve with this change. Everything you can do today with OpenStack.NET will continue to be supported and new APIs will be added once the split is complete. 
+
+In addition, our integration tests will be running on pure OpenStack, which should make it easier to catch problems due to differences between Rackspace and OpenStack before they are released.
