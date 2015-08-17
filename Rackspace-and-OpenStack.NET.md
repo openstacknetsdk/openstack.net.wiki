@@ -26,7 +26,7 @@ publicIPService.AssignIP("{server-id}");
 The first release for v2.0 will see any Rackspace specific services removed from the OpenStack.NET package and moved to the Rackspace package. If you haven't already migrated your code to use the Rackspace package, namespaces and method signatures, this is when you *have* to do so in order to keep taking new versions of OpenStack.NET.
 
 ## Do I have to migrate to v2.0?
-Nope! If you are happy with the existing set of supported features, then feel free to stay on the 1.3 release. Just keep in mind that no new development is going to be added to the 1.3 release.
+Nope! If you are happy with the existing set of supported features, then feel free to stay on the [1.4.x release](https://github.com/openstacknetsdk/openstack.net/tree/release/1.4.x). Just keep in mind that no new development is going to be added to the 1.4 release.
 
 ## Will OpenStack.NET continue to be actively developed?
 YES! In fact, support for vanilla OpenStack should improve with this change. Everything you can do today with OpenStack.NET will continue to be supported and new APIs will be added once the split is complete. 
