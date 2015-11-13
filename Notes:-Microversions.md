@@ -28,7 +28,7 @@ We want to make life easiest for 1 and 2, while not making 3's job impossible.
 
 ## Examples
 
-User #1 is using vanilla 2.1 without microversions.
+User #1 is using vanilla 2.1 without microversions:
 
 ```csharp
 using OpenStack.Compute.v2_1;
@@ -37,7 +37,7 @@ var computeService = new ComputeService(...);
 var result = computeService.GetVncConsole("<serverId>", "novnc");
 ```
 
-User #2 is using their preferred microversion, 2.6;
+User #2 is using their preferred microversion, 2.6:
 
 ```csharp
 using OpenStack.Compute.v2_6;
@@ -48,7 +48,7 @@ var computeService = new ComputeService(...);
 var result = computeService.GetRemoteConsole("<serverId>", "vnc", "novnc");
 ```
 
-User #3 needs to handle running their application against any microversion.
+User #3 needs to handle running their application against any microversion:
 ```csharp
 using OpenStack.Compute;
 
