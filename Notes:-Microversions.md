@@ -54,6 +54,7 @@ using OpenStack.Compute;
 
 var computeService2_1 = new 2_1.ComputeService(...);
 var computeService2_6 = computeService2_1.BuildMicroversion(2.6);
+// if the current provider supports 2.6, they will get service back which communicates using 2.6, otherwise null.
 if(computeService2_6 != null)
 {
   var result = computeService2_6.GetRemoteConsole("<serverId>", "vnc", "novnc");
