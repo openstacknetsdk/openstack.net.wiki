@@ -26,3 +26,41 @@ We want to make life easiest for 1 and 2, while not making 3's job impossible.
 * #2 picks a microversion by specifying it once in a using directive and is done.
 * #3 will need to query the OpenStack instance for the range of supported microversions and react accordingly.
 
+## Examples
+
+User #1 is using vanilla 2.1 without microversions.
+
+```csharp
+using OpenStack.Compute.v2_1;
+
+var computeService = new ComputeService(...);
+var result = computeService.GetVncConsole("<serverId>", "novnc");
+```
+
+User #2 is using their preferred microversion, 2.6;
+
+```csharp
+using OpenStack.Compute.v2_6;
+
+var computeService = new ComputeService(...);
+// user cannot use and does not see GetVncConsole as it has been deprecated.
+// Instead they now see a new function that replaces it, GetRemoteConsole
+var result = computeService.GetRemoteConsole("<serverId>", "vnc", "novnc");
+```
+
+User #3 needs to handle running their application against any microversion.
+```csharp
+using OpenStack.Compute;
+
+var computeService2_1 = new 2_1.ComputeService(...);
+var computeService2_6 = computeService2_1.BuildMicroversion(2.6);
+if(computeService2_6 != null)
+{
+  var result = computeService2_6.GetRemoteConsole("<serverId>", "vnc", "novnc");
+}
+else 
+{
+  var result = computeService2_1.GetVncConsole("<serverId>", "novnc");
+}
+
+```
