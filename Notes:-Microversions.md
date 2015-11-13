@@ -13,7 +13,7 @@ The API docs are not yet in sync with the microversions and you can't tell from 
 The SDK needs to support a few scenarios:
 
 1. Single cloud user, has no idea what a microversion is and just wants to get the job done.
-2. Multi-cloud user, found a microversion that has what they want and they are sticking to it.
+2. Multi-cloud user, found a microversion that has what they want on multiple providers and they are sticking to it.
 3. Multi-cloud developer. Needs to know what is supported and easily fallback to other workarounds.
 
 We want to make life easiest for 1 and 2, while not making 3's job impossible.
