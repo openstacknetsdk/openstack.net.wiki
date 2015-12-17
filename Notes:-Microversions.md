@@ -48,20 +48,17 @@ var computeService = new ComputeService(...);
 var result = computeService.GetRemoteConsole("<serverId>", "vnc", "novnc");
 ```
 
-User #3 needs to handle running their application against any microversion:
+User #3 needs to handle running their application against any microversion. This relies on redoing identity which is scheduled for 1.5.2.
 ```csharp
-using OpenStack.Compute;
+using OpenStack.Identity;
 
-var computeService2_1 = new 2_1.ComputeService(...);
-var computeService2_6 = computeService2_1.BuildMicroversion(2.6);
-// if the current provider supports 2.6, they will get service back which communicates using 2.6, otherwise null.
-if(computeService2_6 != null)
+var credentials = new Credentials("username", "project", "password");
+var identity = new IdentityService(credentials);
+var serviceCatalog = identity.GetServiceCatalog();
+if(serviceCatalog.HasCompute(2.12) == true)
 {
-  var result = computeService2_6.GetRemoteConsole("<serverId>", "vnc", "novnc");
-}
-else 
-{
-  var result = computeService2_1.GetVncConsole("<serverId>", "novnc");
+  var compute = serviceCatalog.BuildComputeService(2.12);
+  compute.DoFancyStuff();
 }
 
 ```
