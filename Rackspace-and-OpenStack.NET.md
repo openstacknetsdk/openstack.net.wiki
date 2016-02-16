@@ -1,15 +1,15 @@
 OpenStack.NET was originally developed in house at Rackspace and it shows... But soon that will change! 
 
-During the 1.5.x releases Rackspace solutions will be isolated and copied into a new [Rackspace .NET SDK](https://rackspace.github.io/rackspace-net-sdk) project. When that process is complete, OpenStack.NET v2.0 will be pure OpenStack and companies such as Rackspace and HP can build on top of that with their own package.
+During the 1.x releases Rackspace solutions will be isolated and copied into a new [Rackspace .NET SDK](https://rackspace.github.io/rackspace-net-sdk) project. When that process is complete, OpenStack.NET v2.0 will be pure OpenStack and companies such as Rackspace and HP can build on top of that with their own package.
 
 The goal is to make it easier to contribute to OpenStack.NET, without dealing with any company's specific concerns. This also lets each company add support for their non-OpenStack solutions without mucking up OpenStack.NET. A win-win!
 
-The roadmap is outlined in the [OpenStack.NET 1.5.x milestones](https://github.com/openstacknetsdk/openstack.net/milestones) and the [Rackspace .NET SDK 0.x milestones](https://github.com/rackspace/rackspace-net-sdk/milestones).
+The roadmap is outlined in the [OpenStack.NET 1.x milestones](https://github.com/openstacknetsdk/openstack.net/milestones) and the [Rackspace .NET SDK 0.x milestones](https://github.com/rackspace/rackspace-net-sdk/milestones).
 
 ## What does this mean for me during the migration?
 None of your existing code needs to change at all. 
 
-During the 1.5.x releases, Rackspace specific services will be marked with [Obsolete] giving you warning that once v2.0 hits, that service will move to the Rackspace package. At any time, you can update your code to reference the services in their new location or wait for v2.0 and migrate your code in one go.
+During the 1.x releases, Rackspace specific services will be marked with [Obsolete] giving you warning that once v2.0 hits, that service will move to the Rackspace package. At any time, you can update your code to reference the services in their new location or wait for v2.0 and migrate your code in one go.
 
 Support for new Rackspace APIs (e.g. RackConnect) will be added to the Rackspace NuGet package. Just add a reference to it and start using the new services. Here's an example of what that would look like
 
