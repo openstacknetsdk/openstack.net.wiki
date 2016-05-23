@@ -90,6 +90,7 @@ IEnumerable<ContainerObject> containerObjectList = cloudFilesProvider.ListObject
 ```
 
 ### Make Container Public (CDN Enable)
+This is a Rackspace only feature.
 
 ```c#
 var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);
@@ -97,11 +98,67 @@ cloudFilesProvider.EnableCDNOnContainer("container name");
 ```
 
 ### Make Container Private (CDN Disable)
+This is a Rackspace only feature.
 
 ```c#
 var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);
 cloudFilesProvider.DisableCDNOnContainer("container name"); 
 ```
+
+### Generate Temporary Public URL
+If you can't use CDN enabled containers, you can use the Temp URL functionality to create special URLs which grant an anonymous user access to a file. In the example below, a URL is generated which grants read access for 1 day.
+
+Note that your account must have a Temp-URL-Key account metadata value set first. This value should be set once, and then reused. Changing the Temp-URL-Key will invalidate previously generated temp URLs.
+
+```csharp
+using System;
+using System.Collections.Generic;
+using JSIStudios.SimpleRESTServices.Client;
+using net.openstack.Core.Domain;
+using net.openstack.Providers.Rackspace;
+
+namespace TempURL
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            var region = "{region}";
+            // See https://github.com/openstacknetsdk/openstack.net/wiki/Connect-and-Authenticate#example for how to authenticate against OpenStack instead of Rackspace.
+            var user = new CloudIdentity
+            {
+                Username = "{username}",
+                APIKey = "{apikey}"
+            };
+
+            var cloudfiles = new CloudFilesProvider(user);
+
+            // Create or initialize your account's key used to generate temp urls
+            const string accountTempUrlHeader = "Temp-Url-Key";
+            var accountMetadata = cloudfiles.GetAccountMetaData(region);
+            string tempUrlKey;
+            if (!accountMetadata.ContainsKey(accountTempUrlHeader))
+            {
+                tempUrlKey = Guid.NewGuid().ToString();
+                var updateMetadataRequest = new Dictionary<string, string> { {accountTempUrlHeader, tempUrlKey}};
+                cloudfiles.UpdateAccountMetadata(updateMetadataRequest, region);
+            }
+            else
+            {
+                tempUrlKey = accountMetadata[accountTempUrlHeader];
+            }
+
+            // Generate a public URL for a cloud file which is good for 1 day
+            var containerName = "{container-name}";
+            var fileName = "{file-name}";
+            var expiration = DateTimeOffset.UtcNow + TimeSpan.FromDays(1);
+            Uri tempUrl = cloudfiles.CreateTemporaryPublicUri(HttpMethod.GET, containerName, fileName, tempUrlKey, expiration, region);
+        }
+    }
+}
+
+```
+
 ### Enable Static on Container
 
 ```c#
