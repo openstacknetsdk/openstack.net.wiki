@@ -227,7 +227,48 @@ ObjectStore copyObjectResponse = cloudFilesProvider.CopyObject("source container
 var cloudFilesProvider = new CloudFilesProvider(cloudIdentity);
 cloudFilesProvider.PurgeObjectFromCDN("container name", "object name");
 ```
+### Create subdirectories in a container
+Containers cannot be nested, however you can simulate subdirectories by using URL path separators in the object name. In the example below, the object name is `thumbnails/tiny-logo.png` and the resulting public URL of the file is: http://abc123.r27.cf1.rackcdn.com/thumbnails/logo.png.
 
+```csharp
+using System;
+using net.openstack.Core.Domain;
+using net.openstack.Providers.Rackspace;
+
+namespace CloudFileSubdirectories
+{
+    public class Program
+    {
+        public static void Main()
+        {
+            // Authenticate
+            const string region = "DFW";
+            var user = new CloudIdentity
+            {
+                Username = "username",
+                APIKey = "apikey"
+            };
+            var cloudfiles = new CloudFilesProvider(user);
+
+            // Create a container
+            cloudfiles.CreateContainer("images", region: region);
+
+            // Make the container publically accessible
+            long ttl = (long)TimeSpan.FromMinutes(15).TotalSeconds;
+            cloudfiles.EnableCDNOnContainer("images", ttl, region);
+            var cdnInfo = cloudfiles.GetContainerCDNHeader("images", region);
+            string containerPrefix = cdnInfo.CDNUri;
+
+            // Upload a file to a "subdirectory" in the container
+            cloudfiles.CreateObjectFromFile("images", @"C:\tiny-logo.png", "thumbnails/logo.png", region: region);
+
+            // Print out the URL of the file
+            Console.WriteLine($"Uploaded to {containerPrefix}/thumbnails/logo.png");
+            // Uploaded to http://abc123.r27.cf1.rackcdn.com/thumbnails/logo.png
+        }
+    }
+}
+```
 ##Troubleshooting
 ### Error:The user does not have access to the requested service or region.
 
